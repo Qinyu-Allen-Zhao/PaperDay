@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>PaperDay · 论文阅读日报</title>
+  <link rel="icon" href="./logo.svg">
+  <link rel="stylesheet" href="./journal.css">
+  <script type="module" src="./journal.js"></script>
+</head>
+<body>
+  <header>
+    <a href="./" class="brand"><img alt="" src="./logo.svg" width="37" height="37">PaperDay</a>
+    <a class="repo" href="https://github.com/Qinyu-Allen-Zhao/PaperDay" rel="noopener noreferrer" target="_blank">GitHub <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </header>
+  <main>
+    <section class="cover">
+      <canvas aria-hidden="true"></canvas>
+      <div><h1>论文阅读日报</h1><p id="stats">速读简报　 /　 专题精读</p></div>
+    </section>
+    <section id="journal" aria-live="polite"></section>
+  </main>
+  <dialog><button aria-label="关闭">×</button><img id="full" alt="放大图表"></dialog>
+  <footer>PaperDay</footer>
+</body>
+</html>
